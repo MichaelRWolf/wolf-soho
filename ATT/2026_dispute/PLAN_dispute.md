@@ -433,9 +433,7 @@ When AT&T replies, their answer should address:
 ## Files in This Dispute Directory
 
 - **[PLAN_dispute.md](PLAN_dispute.md)** (this file) -- Strategy and timeline
-- **analysis_comparison.md** -- Detailed month-by-month bill breakdown (TBD)
-- **letters/** -- Formal dispute letter and correspondence drafts
-- **evidence/** -- Scans of bills, receipts, call transcripts (as collected)
+- Full file list: see [CLAUDE.md](CLAUDE.md). No subdirectories exist; bill PDFs are in [../ATTBill/](../ATTBill/).
 
 ---
 

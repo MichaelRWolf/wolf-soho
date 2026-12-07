@@ -4,7 +4,7 @@
 
 Tracking AT&T account billing dispute for account **293590230** (Michael Wolf). Billing increased from expected **$135/month** to actual **$267.98/month** (2x expected), with unauthorized plan changes and device classification errors spanning January 2025 - October 2026.
 
-**Status:** Formal dispute drafting in progress. Call with Danielle (Oct 13, 8:30 PM) confirmed plan change investigation needed for April 2026. Awaiting Wendy review of DISPUTE_LETTER_OUTLINE.md before app submission.
+**Status:** Formal dispute drafting in progress. Call with Danielle (Oct 13, 8:30 PM) confirmed plan change investigation needed for April 2026. Awaiting Wendy review of dispute_letter_outline.md before app submission.
 
 ---
 
@@ -151,9 +151,10 @@ Tracking AT&T account billing dispute for account **293590230** (Michael Wolf). 
 As new evidence is collected:
 
 - Scan all bills and save as `../ATTBill/ATTBill_*.pdf`
-- Save call transcripts as `transcripts/call_*.txt`
-- Save receipts as `receipts/*.pdf`
-- Draft letters in `letters/*.md`
+- Save call transcripts in this directory as `call_*.txt`
+- Save receipts in this directory as `*.pdf`
+- Draft letters in this directory as `*.md`
+- No subdirectories exist; keep new files flat here
 
 **This keeps the dispute organized and ready for formal submission or legal review.**
 
