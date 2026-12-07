@@ -150,7 +150,7 @@ Tracking AT&T account billing dispute for account **293590230** (Michael Wolf). 
 
 As new evidence is collected:
 
-- Scan all bills and save as `bills/ATTBill_*.pdf`
+- Scan all bills and save as `../ATTBill/ATTBill_*.pdf`
 - Save call transcripts as `transcripts/call_*.txt`
 - Save receipts as `receipts/*.pdf`
 - Draft letters in `letters/*.md`
