@@ -103,7 +103,7 @@ If you factory reset loco-bridge and need to access it during recovery:
 
 ### System WiFi Configuration (System-Wide)
 
-Before starting bench setup, disable WiFi globally. This setting applies to **all locations**, not just the Ubiquiti-Setup location.
+Before starting bench setup, disable WiFi globally. This setting applies to **all locations**, not just the Ubiquiti Setup location.
 
 - **Menu bar:** Click WiFi icon → **Turn WiFi Off**
 - *(It stays off across location switches until you toggle it back on)*
@@ -113,7 +113,7 @@ Before starting bench setup, disable WiFi globally. This setting applies to **al
 Create and configure a new network location. These settings are saved **per location** -- switching locations changes them automatically.
 
 1. System Settings → Network → Location → **Add Location**
-2. Name: `Ubiquiti-Setup`
+2. Name: `Ubiquiti Setup` (already exists on michael-air; reuse it)
 3. In the right pane, configure services:
    - **Belkin USB-C LAN / Thunderbolt Ethernet:** Enabled (selected in list)
    - All other services: Disabled (not in list or unselected)
@@ -297,7 +297,7 @@ Navigate to: **Wireless** (may be under **Advanced** in some firmware versions)
 
 ## Validation (Bench)
 
-**Before starting:** Confirm you're using the `Ubiquiti-Setup` network location (System Settings → Network → Location dropdown shows `Ubiquiti-Setup`). This activates the Belkin USB-C LAN configuration.
+**Before starting:** Confirm you're using the `Ubiquiti Setup` network location (System Settings → Network → Location dropdown shows `Ubiquiti Setup`). This activates the Belkin USB-C LAN configuration.
 
 ### Bench Validation Steps
 
@@ -366,7 +366,7 @@ Or via SSH config alias: `ssh loco-bridge`
    - Wait for boot (30 seconds)
 
 3. **Verify Signal:**
-   - **Location:** Switch to `Ubiquiti-Setup` location (System Settings → Network → Location)
+   - **Location:** Switch to `Ubiquiti Setup` location (System Settings → Network → Location)
    - SSH into `192.168.1.20` (via the temporary PoE connection through Belkin USB-C LAN)
    - Check signal strength: `cat /tmp/system.cfg | grep rssi`
    - Should be **-50 to -60 dBm** in the cone zone

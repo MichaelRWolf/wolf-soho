@@ -17,7 +17,7 @@ Bench configuration of Ubiquiti airMAX PtP link (NanoStation Loco 5AC) for the *
 ## Safety / Guardrails
 
 * Do **not** change your primary network location
-* Use a temporary macOS Location (e.g. `Ubiquiti-Setup`)
+* Use a temporary macOS Location (e.g. `Ubiquiti Setup`)
 * Configure **one radio at a time**
 
 ---
@@ -25,7 +25,7 @@ Bench configuration of Ubiquiti airMAX PtP link (NanoStation Loco 5AC) for the *
 ## macOS Setup (Temporary Location)
 
 1. System Settings → Network → Location → **Add Location**
-2. Name: `Ubiquiti-Setup`
+2. Name: `Ubiquiti Setup` (already exists on michael-air; reuse it)
 3. Enable only **Belkin USB-C LAN / Thunderbolt Ethernet**
 4. IPv4: **Configure Manually**
    * IP Address: `192.168.1.100`
@@ -34,6 +34,25 @@ Bench configuration of Ubiquiti airMAX PtP link (NanoStation Loco 5AC) for the *
 5. Wi-Fi: Off
 
 *Note: The Loco5AC radios are managed via static IPs in `192.168.1.0/24` (AP: `192.168.1.20`, Station: `192.168.1.21`). Manual IP is required for bench setup.*
+
+### Bench alias (preferred on michael-air)
+
+Tried "Using DHCP with Manual Address" in System Settings. The IP field stays at `0.0.0.0` with a warning, so it won't save. Use the alias instead. It lasts until reboot, and it works from the **Automatic** location, so the Mac keeps DHCP internet on the same adapter.
+
+```bash
+sudo ifconfig en12 alias 192.168.1.100 255.255.255.0
+ifconfig en12 | grep 192.168.1.100
+ping -c 3 192.168.1.20
+ping -c 3 192.168.1.21
+```
+
+Remove it when done:
+
+```bash
+sudo ifconfig en12 -alias 192.168.1.100
+```
+
+Open the radio pages in **Safari** at `https://192.168.1.20` and `https://192.168.1.21`.
 
 ---
 
@@ -87,6 +106,16 @@ In a Point-to-Point link, one radio is the **AP (master)** and the other is the 
 ## House-Side Radio (AP / PTP Master)
 
 * MAC Address: **1C:6A:1B:CA:EF:9B**
+* Config backup (2026-12-28): 1Password, `Wolfden - Ubiquiti Loco5AC - AP PtP`, attachment `loco-ap_config_2026-12-28.cfg`
+
+**Device label** (photo: [loco_ap_label.jpg](loco_ap_label.jpg), taken 2026-12-28):
+
+* Model: NanoStation AC loco, M/N `Loco5AC`
+* Power: 24V 0.3A GigE PoE
+* FCC ID: SWX-NS5ACLW / IC: 6545A-NS5ACLW
+* MAC ID (label): `1C6A1BCAEF9B`
+* Label part code: `*2530AV`
+* No default password on the label.
 
 **UI Settings (Network):**
 
@@ -112,6 +141,7 @@ In a Point-to-Point link, one radio is the **AP (master)** and the other is the 
 ## RV-Side Radio (Station)
 
 * MAC Address: **1C:6A:1B:C6:E5:A3**
+* Config backup (2026-12-28): 1Password, `Wolfden - Ubiquiti Loco5AC - Station PtP`, attachment `loco-station_config_2026-12-28.cfg`
 
 **UI Settings (Network):**
 
