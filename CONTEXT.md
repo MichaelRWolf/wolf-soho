@@ -16,11 +16,19 @@ ambiguous language. Read this file at the start of any network-related session.
 
 ## Network Infrastructure -- Rascally Raccoon PtP (Winter 2025-2026) -- Moe's House Side
 
-| Name              | Device                       | IP (Static)  |
-|-------------------|------------------------------|--------------|
-| `loco-ap`         | Ubiquiti NanoStation Loco5AC | 192.168.1.20 |
-| `spectrum-router` | Spectrum SAC2V1A             |              |
-| `moes-roomba`     | iRobot Roomba i7             |              |
+| Name          | Device                                        | IP (Static)                                      |
+|---------------|-----------------------------------------------|--------------------------------------------------|
+| `loco-ap`     | Ubiquiti NanoStation Loco5AC                  | 192.168.1.20                                     |
+| `moe-router`  | T-Mobile modem/gateway (installed 2026-12-29) | 192.168.12.1 (DHCP gateway, observed from beryl) |
+| `moes-roomba` | iRobot Roomba i7                              |                                                  |
+
+### Retired names
+
+| Name              | Device           | Status                                                                |
+|-------------------|------------------|-----------------------------------------------------------------------|
+| `spectrum-router` | Spectrum SAC2V1A | Decommissioned 2026-12-29; replaced by `moe-router`. Dated logs only. |
+
+Current setup: [PROJECT_raccoon_ethernet_2026-12.md](PROJECT_raccoon_ethernet_2026-12.md).
 
 ## Network Infrastructure -- Trails End Campground (Summer 2026)
 

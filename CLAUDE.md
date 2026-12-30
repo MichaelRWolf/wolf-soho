@@ -79,7 +79,7 @@ make uninstall-launchd     # Unload macOS scheduled agents
 
 All documentation uses canonical names from CONTEXT.md. This prevents ambiguity when discussing:
 
-- Network devices: `beryl` (GL.iNet router), `loco-ap` / `loco-station` (Ubiquiti PtP), `spectrum-router` (Moe's home)
+- Network devices: `beryl` (GL.iNet router), `loco-ap` / `loco-station` (Ubiquiti PtP), `moe-router` (Moe's home, T-Mobile since 2026-12-29)
 - Computing: `michael-air` (primary), `michael-pro` (archived), `wendy-pro`, `wolf-air` (backup)
 - SSIDs: `running-wolf-router`, `running-wolf-ptp`, etc.
 
@@ -90,7 +90,7 @@ All documentation uses canonical names from CONTEXT.md. This prevents ambiguity 
 Two independent locations connected by a point-to-point (PtP) RF link:
 
 - **RV side**: beryl (main router) ↔ loco-station (RF transmitter) with POE injector
-- **Moe's side**: spectrum-router (ISP) ↔ loco-ap (RF receiver) with POE injector
+- **Moe's side**: moe-router (ISP, T-Mobile) ↔ loco-ap (RF receiver) with POE injector
 - **Bridge**: PtP operates on `running-wolf-ptp` SSID, 5.0 GHz, typically 867 Mbps link speed
 
 Detailed setup in Ubiquiti/HOWTO_rascally_raccoon_PtP_*.md.

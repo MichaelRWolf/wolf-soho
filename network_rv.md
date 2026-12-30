@@ -15,13 +15,15 @@ beryl LAN (192.168.8.0/24)
 
 ## Variant: Rascally Raccoon
 
-WAN source: Spectrum ISP at Moe's house via Ubiquiti PtP link (~460 ft, 5 GHz).
+WAN source: T-Mobile at Moe's house (via `moe-router`, installed 2026-12-29) through the Ubiquiti
+PtP link (~460 ft, 5 GHz). Spectrum was decommissioned 2026-12-29. Current setup:
+[PROJECT_raccoon_ethernet_2026-12.md](PROJECT_raccoon_ethernet_2026-12.md).
 
 ### Data Path
 
 ```text
 internet
-  → spectrum-router (192.168.1.1)
+  → moe-router (192.168.12.1, as of 2026-12-29; was spectrum-router 192.168.1.1)
   -> indoor cable
   -> poe-moe 
   -> flat cable

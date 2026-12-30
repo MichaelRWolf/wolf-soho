@@ -1,5 +1,8 @@
 # Project: Rascally Raccoon Ethernet Outage -- 2026-05
 
+Superseded for current state by [PROJECT_raccoon_ethernet_2026-12.md](PROJECT_raccoon_ethernet_2026-12.md).
+`spectrum-router` decommissioned 2026-12-29 (Moe installed T-Mobile modem). Names below are historical.
+
 ## Context
 
 PtP internet link between Moe's house and RV stopped working Sunday 2026-05-04 between 02:00

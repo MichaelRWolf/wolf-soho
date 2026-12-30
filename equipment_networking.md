@@ -94,13 +94,24 @@
 - Power: 24V passive PoE (POE-24-12W injector, not included)
 - Docs: [device_info.md](Ubiquiti/device_info.md)
 
-## `spectrum-router` -- Spectrum SAC2V1A
+## `moe-router` -- T-Mobile modem/gateway
+
+- Installed: 2026-12-29 by Moe (replaces Spectrum)
+- LAN gateway: 192.168.12.1 (observed as beryl's DHCP gateway, 2026-12-30)
+- Model, serial, MAC: TBD -- record from the device label or admin page
+- Location: Moe's house; upstream ISP gateway
+- Admin: Moe (credentials in 1Password if shared)
+- Setup and probes: [PROJECT_raccoon_ethernet_2026-12.md](PROJECT_raccoon_ethernet_2026-12.md)
+
+### `spectrum-router` -- Spectrum SAC2V1A (DECOMMISSIONED 2026-12-29)
+
+Replaced by `moe-router`. Kept for history.
 
 - Serial: A5L4H956C14029
 - MAC: A8:97:CD:70:61:D0
 - WAN IPv4: 50.89.8.254
 - Firmware: 7.0.1-1-795640-g202508082008-SAC2V1A-prod (verified 2026-05-12)
-- Location: Moe's house; upstream ISP gateway
+- Location: Moe's house; upstream ISP gateway (was)
 - Admin: Moe (credentials in 1Password if shared)
 
 ## Trails End Campground (Summer 2026)

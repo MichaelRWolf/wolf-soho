@@ -22,7 +22,7 @@ Primary goal: create a stable baseline so we can focus on improving macOS `netwo
 
 ## Topology snapshot (after)
 
-- ISP (currently: Spectrum cable)
+- ISP: Spectrum cable through 2026-12-28; decommissioned 2026-12-29, now T-Mobile via `moe-router`
 - House-side PtP radio: Ubiquiti NanoStation Loco5AC (AP)
 - RV-side PtP radio: Ubiquiti NanoStation Loco5AC (Station)
 - RV router: GL.iNet Beryl (GL-MT1300)
@@ -45,11 +45,11 @@ The PtP link is treated as a boring wire:
   - Typically lower and more predictable once LTE is out of the path.
 - Debuggability
   - Problems become separable:
-    - LAN/Wi‑Fi
+    - LAN/Wi-Fi
     - PtP bridge
     - ISP uplink / queueing behavior
 - Operational stability
-  - Static management IPs on the radios; fewer “discovery/DHCP” failure modes.
+  - Static management IPs on the radios; fewer "discovery/DHCP" failure modes.
 
 ---
 
@@ -71,7 +71,7 @@ PtP improves the middle of the network but cannot change:
 
 ---
 
-## Interpreting `networkQuality` “Responsiveness: Low”
+## Interpreting `networkQuality` "Responsiveness: Low"
 
 Working definition for this project:
 
@@ -88,7 +88,7 @@ With LTE removed, this becomes a queue management problem first, not an RF/align
 
 - Upload saturation is filling a single FIFO queue (router or ISP), delaying small interactive packets.
 - Multiple concurrent upstream flows (cloud sync, backups, calls) amplify queueing.
-- Wi‑Fi airtime/contention may contribute, but if Responsiveness is still Low on Ethernet, WAN queueing dominates.
+- Wi-Fi airtime/contention may contribute, but if Responsiveness is still Low on Ethernet, WAN queueing dominates.
 
 ---
 
@@ -98,16 +98,16 @@ With LTE removed, this becomes a queue management problem first, not an RF/align
 
 - Pick a consistent test posture:
   - Same client machine
-  - Prefer Ethernet to RV router for baseline (then repeat on Wi‑Fi)
+  - Prefer Ethernet to RV router for baseline (then repeat on Wi-Fi)
   - Minimize background uploads/downloads
 - Capture:
   - `networkQuality -v` output
   - What else was happening on the network (calls, sync, streaming)
 
-### 2) Confirm it’s uplink-driven
+### 2) Confirm it's uplink-driven
 
 - Re-run `networkQuality -v` while intentionally saturating upload (e.g., large upload, cloud backup).
-- If idle latency remains good but loaded latency worsens, that’s classic upstream bufferbloat.
+- If idle latency remains good but loaded latency worsens, that's classic upstream bufferbloat.
 
 ### 3) Add queue management (SQM) at the correct choke point
 
@@ -116,7 +116,7 @@ Principle: shape where you control the queue (typically the WAN egress of your r
 - Enable SQM (CAKE or fq_codel) on the WAN router if available.
 - Start with conservative shaping rates below the measured ISP rates.
 
-### 4) Iterate rates until “loaded latency” improves
+### 4) Iterate rates until "loaded latency" improves
 
 - Lower uplink shaping rate until loaded latency meaningfully drops.
 - Then tune downlink shaping only if needed.

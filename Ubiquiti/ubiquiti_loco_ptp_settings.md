@@ -12,7 +12,7 @@ Related transition/performance docs (for bufferbloat / `networkQuality` Responsi
 
 ---
 
-## Wolfden – Ubiquiti Loco5AC – AP PtP
+## Wolfden - Ubiquiti Loco5AC - AP PtP
 
 ### Common to Loco5AC (Station)
 
@@ -37,7 +37,7 @@ Related transition/performance docs (for bufferbloat / `networkQuality` Responsi
 
 ---
 
-## Wolfden – Ubiquiti Loco5AC – Station PtP
+## Wolfden - Ubiquiti Loco5AC - Station PtP
 
 ### Common to Loco5AC
 
@@ -63,7 +63,7 @@ Related transition/performance docs (for bufferbloat / `networkQuality` Responsi
 
 ---
 
-## Wolfden – Running Wolf PtP – WPA2 Link Key
+## Wolfden - Running Wolf PtP - WPA2 Link Key
 
 - Authentication: WPA2 Personal (PSK)
 - Encryption: AES
@@ -71,7 +71,10 @@ Related transition/performance docs (for bufferbloat / `networkQuality` Responsi
 
 ---
 
-## Rascally Raccoon – Spectrum Router (Moe's)
+## Rascally Raccoon - Spectrum Router (Moe's) -- DECOMMISSIONED 2026-12-29
+
+Replaced by `moe-router` (T-Mobile modem, installed by Moe 2026-12-29). Kept for history. See
+[PROJECT_raccoon_ethernet_2026-12.md](../PROJECT_raccoon_ethernet_2026-12.md).
 
 Upstream internet source for the PtP link. Contact Moe for admin access.
 
