@@ -1,9 +1,9 @@
-# Formal AT&T Billing Dispute and Request for Account Review
+**Formal AT&T Billing Dispute and Request for Account Review**
 
 **Date:** November 8, 2026
  **Account holder:** Michael Wolf
  **Account number:** 293590230
- **Dispute period:** January 2025-present
+ **Dispute period:** January 2025–present
 
 Dear AT&T Customer Relations,
 
@@ -11,7 +11,7 @@ We have been AT&T customers since early 2000. We are requesting a formal investi
 
 Our concerns began with a January 2025 sales agreement and were compounded by an unauthorized plan change in spring 2026. More recently, we have encountered additional difficulties obtaining reliable service information, written documentation, and clarity about our current bill.
 
-**1. January 2025 -- Original Agreement Not Honored**
+**1. January 2025 — Original Agreement Not Honored**
 
 In January 2025, we visited an AT&T store in Dunnellon, Florida, to replace our aging iPhones.
 
@@ -25,14 +25,14 @@ We also **explicitly declined AT&T Next Up**, as we have no interest in frequent
 
 The salesperson warned us that our first bill would be unusually high because of initial charges, but assured us that subsequent bills would reflect the lower recurring price.
 
-Instead, our recurring bills were substantially higher than the amount promised. By mid-2025, they exceeded $200/month, eventually reaching approximately $265-270/month.
+Instead, our recurring bills were substantially higher than the amount promised. By mid-2025, they exceeded $200/month, eventually reaching approximately $265–270/month.
 
 We also discovered that we had been charged $10/month per phone for Next Up Anytime, despite explicitly declining this service.
 
 **We dispute the charges exceeding the original agreed-upon arrangement and the unauthorized Next Up charges.
 **
 
-**2. Spring 2026 -- Unauthorized Plan Change
+**2. Spring 2026 — Unauthorized Plan Change
 **
 
 In spring 2026, we returned to the Dunnellon store after discovering how much more we had been paying than agreed.
@@ -51,7 +51,9 @@ Our billing records indicate a plan-change event around April 28, 2026. We reque
 
 **We dispute this unauthorized change and request reversal of all resulting overcharges.**
 
-**3. October 2026 -- Hotspot Problems and Further Service Changes
+
+
+**3. October 2026 — Hotspot Problems and Further Service Changes
 **
 
 In early October, after leaving Copper Harbor, Michigan, we experienced problems with our portable hotspot.
@@ -103,7 +105,8 @@ We request that AT&T:
 
 We are not proposing an arbitrary settlement amount. We expect AT&T to investigate its own transaction and billing records, determine the correct charges, and reimburse us accordingly.
 
-**Closing**
+**Closing
+**
 
 We have remained AT&T customers for approximately 26 years.
 
