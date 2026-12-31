@@ -123,3 +123,23 @@ Please acknowledge this dispute, provide a case or reference number, and respond
 Sincerely,
 
 **Michael R Wolf and Wendy R Wolf**
+
+
+
+In form lower for how tried to resolve:
+
+ 
+As noted above
+
+Jan 2025 and Spring 2026 - Dunellen store.
+
+early October 2026, phone:
+- Customer loyalty to try to file dispute - told to write
+- Technical to try to fix our HotSpot (which could not be fixed)
+- New plan determined in Chebogen store
+- Customer loyalty to close the 3rd number
+
+(I forgot the name, maybe Customer Loyalty, I forget now - the people one has to talk to to close an account and also allegedly try to resolve our dispute) 
+
+also did not mention: Jan 2025 - Crystal River 
+- we stopped because passing by, to ask a question - right after we made our order in Dunnellon. They said we got a good deal, don't change it or we will lose the deal and price will go up (so we did not change the deal)
